@@ -4,6 +4,7 @@ namespace StringClass
 {
     internal class MyString
     {
+        #region fieldes
         private char[] ArrChar;
         public int Length
         {
@@ -19,6 +20,8 @@ namespace StringClass
                 return count;
             }
         }
+        #endregion
+        #region Constructors
         public MyString(string value)
         {
             //if (string.IsNullOrEmpty(value))
@@ -42,6 +45,9 @@ namespace StringClass
                 ArrChar[i] = c;
             }
         }
+
+        #endregion
+        #region Methodes
         public char this[int index]
         {
             get
@@ -62,6 +68,28 @@ namespace StringClass
             }
             return s;
         }
+
+        public int IndexOf(char c)
+        {
+            int i = 0;
+            for (i = 0; i < ArrChar.Length; i++)
+            {
+                if (ArrChar[i] == c)
+                    return i;
+            }
+            return -1;
+        }
+        public int LastIndexOf(char c)
+        {
+            int i;
+            for (i = ArrChar.Length - 1; i >= 0; i--)
+            {
+                if (ArrChar[i] == c)
+                    return i;
+            }
+            return ArrChar.Length - i;
+        }
+        #endregion
 
     }
 }
