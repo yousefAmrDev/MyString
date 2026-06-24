@@ -15,18 +15,26 @@ namespace StringClass
             MyString s2 = new MyString('z', 5);
             Console.WriteLine(s2);
         }//first test
-        static void TestIndexAndLastIndexOf()
+        static void TestIndexAndLastIndexOf()//second test
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.IndexOf('m'));
             Console.WriteLine(s1.LastIndexOf('m'));
 
         }
+        static void TestSubString()//second test
+        {
+            MyString s1 = new MyString("mohamed");
+            Console.WriteLine(s1.SubString(1, 2));
+
+        }
         static void Main(string[] args)
         {
 
             //TestMainBasicStructure();  // first test 
-            TestIndexAndLastIndexOf();
+            // TestIndexAndLastIndexOf();//second test
+            TestSubString();//therid test
+
 
         }
     }

@@ -89,6 +89,20 @@ namespace StringClass
             }
             return ArrChar.Length - i;
         }
+        public MyString SubString(int start, int length)
+        {
+            if (start < 0 || length < 0 || start + length > ArrChar.Length)
+                throw new ArgumentOutOfRangeException();
+
+            char[] newArr = new char[length];
+            for (int i = 0; i < length; i++)
+            {
+                newArr[i] = ArrChar[i + start];
+            }
+
+            return new MyString(new string(newArr));
+
+        }
         #endregion
 
     }
