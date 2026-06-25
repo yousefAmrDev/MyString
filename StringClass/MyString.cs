@@ -195,6 +195,14 @@ namespace StringClass
 
         }
 
+        public static MyString operator +(MyString s1, MyString s2)
+        {
+            string result = s1.ToString() + s2.ToString();
+            return new MyString(result);
+
+
+
+        }
         #endregion
 
     }
