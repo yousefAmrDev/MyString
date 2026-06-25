@@ -22,19 +22,24 @@ namespace StringClass
             Console.WriteLine(s1.LastIndexOf('m'));
 
         }
-        static void TestSubString()//second test
+        static void TestSubString()//therid test
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.SubString(1, 2));
 
+        }
+        static void TestReplace()//test  4
+        {
+            MyString s1 = new MyString("mohamed");
+            Console.WriteLine(s1.Replace('m', 'o'));
         }
         static void Main(string[] args)
         {
 
             //TestMainBasicStructure();  // first test 
             // TestIndexAndLastIndexOf();//second test
-            TestSubString();//therid test
-
+            // TestSubString();//therid test
+            TestReplace();
 
         }
     }

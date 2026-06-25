@@ -87,7 +87,7 @@ namespace StringClass
                 if (ArrChar[i] == c)
                     return i;
             }
-            return ArrChar.Length - i;
+            return -1;
         }
         public MyString SubString(int start, int length)
         {
@@ -98,6 +98,26 @@ namespace StringClass
             for (int i = 0; i < length; i++)
             {
                 newArr[i] = ArrChar[i + start];
+            }
+
+            return new MyString(new string(newArr));
+
+        }
+        public MyString Replace(char replaceFrome, char replaceTo)
+        {
+
+
+            char[] newArr = new char[ArrChar.Length];
+            for (int i = 0; i < newArr.Length; i++)
+            {
+                if (ArrChar[i] == replaceFrome)
+                {
+                    newArr[i] = replaceTo;
+                }
+                else
+                {
+                    newArr[i] = ArrChar[i];
+                }
             }
 
             return new MyString(new string(newArr));
