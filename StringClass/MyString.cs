@@ -172,6 +172,29 @@ namespace StringClass
             return new MyString(new string(newArr));
         }
 
+        public MyString Trim()
+        {
+
+
+            int start = 0;
+
+            while (start < ArrChar.Length && ArrChar[start] == ' ')
+                start++;
+
+            int end = ArrChar.Length - 1;
+
+            while (end >= start && ArrChar[end] == ' ')
+                end--;
+            char[] newArr = new char[end - start + 1];
+
+            for (int i = start; i <= end; i++)
+            {
+                newArr[i - start] = ArrChar[i];
+            }
+            return new MyString(new string(newArr));
+
+        }
+
         #endregion
 
     }

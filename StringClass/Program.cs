@@ -51,6 +51,11 @@ namespace StringClass
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.Reverse());
         }
+        static void TestTrim()//test  7
+        {
+            MyString s1 = new MyString("                              mohamed                       ");
+            Console.WriteLine(s1.Trim());
+        }
 
 
         static void Main(string[] args)
@@ -61,8 +66,8 @@ namespace StringClass
             // TestSubString();//therid test
             //  TestReplace();//test  4
             // TestSplit();//test 5
-            TestReverse();
-
+            // TestReverse();//test 6
+            TestTrim();//test 7
         }
     }
 }
