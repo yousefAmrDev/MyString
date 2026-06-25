@@ -33,13 +33,26 @@ namespace StringClass
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.Replace('m', 'o'));
         }
+
+        static void TestSplit()
+        {
+            MyString s = new MyString("-mohamed ---ali- amr-");
+
+            MyString[] result = s.Split('-');
+
+            foreach (var item in result)
+            {
+                Console.WriteLine(item);
+            }
+        }
         static void Main(string[] args)
         {
 
             //TestMainBasicStructure();  // first test 
             // TestIndexAndLastIndexOf();//second test
             // TestSubString();//therid test
-            TestReplace();
+            //  TestReplace();//test  4
+            TestSplit();
 
         }
     }

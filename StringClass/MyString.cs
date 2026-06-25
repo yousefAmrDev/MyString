@@ -123,6 +123,42 @@ namespace StringClass
             return new MyString(new string(newArr));
 
         }
+
+        public MyString[] Split(char delimiter)
+        {
+            int index = 0;
+            int count = 1;
+            for (int i = 1; i < ArrChar.Length - 1; i++)
+            {
+                if (ArrChar[i] == delimiter && ArrChar[i - 1] != delimiter)
+                {
+                    count++;
+                    continue;
+                }
+            }
+
+            string[] newArr = new string[count];
+
+            for (int i = 0; i < ArrChar.Length; i++)
+            {
+                if (ArrChar[i] != delimiter)
+                    newArr[index] += ArrChar[i];
+                else if (ArrChar[i] == delimiter && i != ArrChar.Length && i != 0 && ArrChar[i - 1] != delimiter)
+                    index++;
+                else
+                    continue;
+            }
+
+            MyString[] result = new MyString[count];
+
+            for (int i = 0; i < count; i++)
+            {
+                result[i] = new MyString(newArr[i]);
+            }
+
+            return result;
+
+        }
         #endregion
 
     }
