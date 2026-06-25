@@ -14,27 +14,27 @@ namespace StringClass
 
             MyString s2 = new MyString('z', 5);
             Console.WriteLine(s2);
-        }//first test
-        static void TestIndexAndLastIndexOf()//second test
+        }       //first test
+        static void TestIndexAndLastIndexOf()       //second test
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.IndexOf('m'));
             Console.WriteLine(s1.LastIndexOf('m'));
 
         }
-        static void TestSubString()//therid test
+        static void TestSubString()               //therid test
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.SubString(1, 2));
 
         }
-        static void TestReplace()//test  4
+        static void TestReplace()               //test  4
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.Replace('m', 'o'));
         }
 
-        static void TestSplit()//test 5 
+        static void TestSplit()               //test 5 
         {
             MyString s = new MyString("-mohamed ---ali- amr-");
 
@@ -46,28 +46,44 @@ namespace StringClass
             }
         }
 
-        static void TestReverse()//test  6
+        static void TestReverse()           //test  6
         {
             MyString s1 = new MyString("mohamed");
             Console.WriteLine(s1.Reverse());
         }
-        static void TestTrim()//test  7
+        static void TestTrim()             //test  7
         {
             MyString s1 = new MyString("                              mohamed                       ");
             Console.WriteLine(s1.Trim());
         }
 
+        static void TestOperator()        //test 7
+        {
+            MyString s1 = new MyString("mohamed");
+            MyString s2 = new MyString("yosef");
+            var result = s1 + s2;
+            Console.WriteLine(result);
+        }
 
+        static void TestImplicitConversion()
+        {
+            MyString s1 = new MyString("mohamed");
+            s1 = " ";
+
+        }
         static void Main(string[] args)
         {
 
-            //TestMainBasicStructure();  // first test 
-            // TestIndexAndLastIndexOf();//second test
-            // TestSubString();//therid test
-            //  TestReplace();//test  4
-            // TestSplit();//test 5
-            // TestReverse();//test 6
-            TestTrim();//test 7
+            // TestMainBasicStructure();       // first test 
+            // TestIndexAndLastIndexOf();      //second test
+            // TestSubString();                //therid test
+            //  TestReplace();                 //test  4
+            // TestSplit();                    //test 5
+            // TestReverse();                  //test 6
+            //  TestTrim();                    //test 7
+            // TestOperator();                  //test 8
+            TestImplicitConversion();
+
         }
     }
 }
