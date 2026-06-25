@@ -159,6 +159,19 @@ namespace StringClass
             return result;
 
         }
+
+        public MyString Reverse()
+        {
+            char[] newArr = new char[ArrChar.Length];
+            int temp = 0;
+            for (int i = ArrChar.Length - 1; i >= 0; i--)
+            {
+                newArr[i] = ArrChar[temp];
+                temp++;
+            }
+            return new MyString(new string(newArr));
+        }
+
         #endregion
 
     }

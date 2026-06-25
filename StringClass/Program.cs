@@ -34,7 +34,7 @@ namespace StringClass
             Console.WriteLine(s1.Replace('m', 'o'));
         }
 
-        static void TestSplit()
+        static void TestSplit()//test 5 
         {
             MyString s = new MyString("-mohamed ---ali- amr-");
 
@@ -45,6 +45,14 @@ namespace StringClass
                 Console.WriteLine(item);
             }
         }
+
+        static void TestReverse()//test  6
+        {
+            MyString s1 = new MyString("mohamed");
+            Console.WriteLine(s1.Reverse());
+        }
+
+
         static void Main(string[] args)
         {
 
@@ -52,7 +60,8 @@ namespace StringClass
             // TestIndexAndLastIndexOf();//second test
             // TestSubString();//therid test
             //  TestReplace();//test  4
-            TestSplit();
+            // TestSplit();//test 5
+            TestReverse();
 
         }
     }
