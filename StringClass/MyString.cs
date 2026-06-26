@@ -200,9 +200,34 @@ namespace StringClass
             string result = s1.ToString() + s2.ToString();
             return new MyString(result);
 
-
+        }
+        public static implicit operator MyString(string value)
+        {
+            return new MyString(value);
 
         }
+
+        public override bool Equals(object? obj)
+        {
+            if (obj == null)
+                return false;
+
+            if (obj is not MyString other)
+                return false;
+
+            if (other.Length != this.Length)
+                return false;
+
+
+            for (int i = 0; i < this.Length; i++)
+            {
+                if (this[i] != other[i])
+                    return false;
+            }
+            return true;
+        }
+
+
         #endregion
 
     }

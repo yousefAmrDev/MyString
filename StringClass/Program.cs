@@ -57,7 +57,7 @@ namespace StringClass
             Console.WriteLine(s1.Trim());
         }
 
-        static void TestOperator()        //test 7
+        static void TestOperator()        //test 8
         {
             MyString s1 = new MyString("mohamed");
             MyString s2 = new MyString("yosef");
@@ -65,11 +65,19 @@ namespace StringClass
             Console.WriteLine(result);
         }
 
-        static void TestImplicitConversion()
+        static void TestImplicitConversion()   //test 9
         {
             MyString s1 = new MyString("mohamed");
             s1 = " ";
 
+        }
+        static void TestComperasone()
+        {
+            MyString s1 = new MyString("mohamed");
+            MyString s2 = new MyString("mohamed");
+            MyString s3 = new MyString("yousef");
+            Console.WriteLine(s1.Equals(s2));
+            Console.WriteLine(s1.Equals(s3));
         }
         static void Main(string[] args)
         {
@@ -82,8 +90,8 @@ namespace StringClass
             // TestReverse();                  //test 6
             //  TestTrim();                    //test 7
             // TestOperator();                  //test 8
-            TestImplicitConversion();
-
+            // TestImplicitConversion();           //test 9
+            TestComperasone();
         }
     }
 }
