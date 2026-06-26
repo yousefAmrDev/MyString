@@ -93,7 +93,14 @@ namespace StringClass
         static void TestStartWith()       //test 12
         {
             MyString s = new MyString("yousef");
+            Console.WriteLine(s.StartWith("yo"));
             Console.WriteLine(s.StartWith("g"));
+        }
+        static void TestEndWith()       //test 13
+        {
+            MyString s = new MyString("yousef");
+            Console.WriteLine(s.EndWith("ef"));
+            Console.WriteLine(s.EndWith("g"));
         }
         static void Main(string[] args)
         {
@@ -109,7 +116,8 @@ namespace StringClass
             // TestImplicitConversion();           //test 9
             //     TestComperasone();             //test 10
             // TestJoin();                         //test 11
-            TestStartWith();      //test 12
+            //TestStartWith();      //test 12
+            TestEndWith();       //test 13
         }
     }
 }

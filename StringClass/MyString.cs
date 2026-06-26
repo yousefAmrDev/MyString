@@ -270,6 +270,18 @@ namespace StringClass
             }
             return true;
         }
+        public bool EndWith(string value)
+        {
+            if (string.IsNullOrEmpty(value) || value.Length > Length)
+                return false;
+            int start = this.Length - value.Length;
+            for (int i = start; i < this.Length; i++)
+            {
+                if (value[i - start] != this[i])
+                    return false;
+            }
+            return true;
+        }
         #endregion
 
     }
