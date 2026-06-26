@@ -245,6 +245,19 @@ namespace StringClass
             else
                 return 0;
         }
+
+        public static MyString Join(string separator, string[] values)
+        {
+            if (values == null || values.Length == 0)
+                return new MyString("");
+            MyString s = values[0];
+
+            for (int i = 1; i < values.Length; i++)
+            {
+                s += separator + (MyString)values[i];
+            }
+            return s;
+        }
         #endregion
 
     }

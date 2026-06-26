@@ -71,7 +71,7 @@ namespace StringClass
             s1 = " ";
 
         }
-        static void TestComperasone()
+        static void TestComperasone()        //test 10
         {
             MyString s1 = new MyString("mohamed");
             MyString s2 = new MyString("mohamed");
@@ -81,6 +81,13 @@ namespace StringClass
             int comparItem = s1.Compareto(s2);
             comparItem = s1.Compareto(s3);
 
+        }
+
+        static void TestJoin()
+        {
+
+            string[] values = { "yousef", "amr" };
+            Console.WriteLine(MyString.Join(",", values));
         }
         static void Main(string[] args)
         {
@@ -94,7 +101,9 @@ namespace StringClass
             //  TestTrim();                    //test 7
             // TestOperator();                  //test 8
             // TestImplicitConversion();           //test 9
-            TestComperasone();
+            //     TestComperasone();             //test 10
+            TestJoin();
+
         }
     }
 }
