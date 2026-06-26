@@ -78,6 +78,9 @@ namespace StringClass
             MyString s3 = new MyString("yousef");
             Console.WriteLine(s1.Equals(s2));
             Console.WriteLine(s1.Equals(s3));
+            int comparItem = s1.Compareto(s2);
+            comparItem = s1.Compareto(s3);
+
         }
         static void Main(string[] args)
         {

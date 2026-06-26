@@ -227,7 +227,24 @@ namespace StringClass
             return true;
         }
 
+        public int Compareto(MyString other)
+        {
+            int length = Math.Min(this.Length, other.Length);
+            for (int i = 0; i < length; i++)
+            {
+                if (this[i] < other[i])
+                    return -1;
+                else if (this[i] > other[i])
+                    return 1;
 
+            }
+            if (this.Length < other.Length)
+                return -1;
+            else if (this.Length > other.Length)
+                return 1;
+            else
+                return 0;
+        }
         #endregion
 
     }
