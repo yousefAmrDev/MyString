@@ -83,11 +83,17 @@ namespace StringClass
 
         }
 
-        static void TestJoin()
+        static void TestJoin()              //test 11
         {
 
             string[] values = { "yousef", "amr" };
             Console.WriteLine(MyString.Join(",", values));
+        }
+
+        static void TestStartWith()       //test 12
+        {
+            MyString s = new MyString("yousef");
+            Console.WriteLine(s.StartWith("g"));
         }
         static void Main(string[] args)
         {
@@ -102,8 +108,8 @@ namespace StringClass
             // TestOperator();                  //test 8
             // TestImplicitConversion();           //test 9
             //     TestComperasone();             //test 10
-            TestJoin();
-
+            // TestJoin();                         //test 11
+            TestStartWith();      //test 12
         }
     }
 }

@@ -258,6 +258,18 @@ namespace StringClass
             }
             return s;
         }
+
+        public bool StartWith(string value)
+        {
+            if (string.IsNullOrEmpty(value) || value.Length > Length)
+                return false;
+            for (int i = 0; i < value.Length; i++)
+            {
+                if (value[i] != this[i])
+                    return false;
+            }
+            return true;
+        }
         #endregion
 
     }
