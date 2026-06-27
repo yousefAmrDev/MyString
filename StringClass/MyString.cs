@@ -1,4 +1,6 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.Text;
 
 namespace StringClass
 {
@@ -292,6 +294,44 @@ namespace StringClass
             }
 
             return false;
+        }
+
+        public MyString[] GetWords()
+        {
+            List<MyString> lst = new List<MyString>();
+            {
+                //string ward = string.Empty;
+                //for (int i = 0; i < Length; i++)
+                //{
+                //    if (this[i] != ' ')
+                //        ward += this[i];
+                //    else if (this[i] == ' ' && ward.Length > 0)
+                //    {
+                //        lst.Add(ward);
+                //        ward = string.Empty;
+                //    }
+
+                //}
+                //if (ward.Length > 0)
+                //    lst.Add(ward);
+                //return lst.ToArray();
+            } // not efficient
+
+            StringBuilder ward = new StringBuilder();
+            for (int i = 0; i < Length; i++)
+            {
+                if (this[i] != ' ')
+                    ward.Append(this[i]);
+                else if (this[i] == ' ' && ward.Length > 0)
+                {
+                    lst.Add(ward.ToString());
+                    ward.Clear();
+                }
+
+            }
+            if (ward.Length > 0)
+                lst.Add(ward.ToString());
+            return lst.ToArray();
         }
         #endregion
 

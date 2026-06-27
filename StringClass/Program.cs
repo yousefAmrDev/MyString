@@ -111,6 +111,13 @@ namespace StringClass
             Console.WriteLine(s.Contains("amr"));
 
         }
+        static void TestGetWords()       //test 15
+        {
+            MyString s = new MyString("yousef amr mohamed");
+            s.GetWords();
+
+
+        }
 
         static void Main(string[] args)
         {
@@ -128,7 +135,8 @@ namespace StringClass
             // TestJoin();                         //test 11
             //TestStartWith();      //test 12
             //TestEndWith();       //test 13
-            TestContains();       //test 14
+            //  TestContains();       //test 14
+            TestGetWords();     //test 15
         }
     }
 }
