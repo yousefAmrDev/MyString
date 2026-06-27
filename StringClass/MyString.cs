@@ -333,6 +333,34 @@ namespace StringClass
                 lst.Add(ward.ToString());
             return lst.ToArray();
         }
+
+        public MyString Insert(int index, string value)
+        {
+            if (index < 0 || index > Length || value == null)
+                throw new ArgumentException();
+
+            char[] newArr = new char[Length + value.Length];
+
+
+            for (int i = 0; i < index; i++)
+            {
+                newArr[i] = this[i];
+            }
+
+
+            for (int i = index; i < index + value.Length; i++)
+            {
+                newArr[i] = value[i - index];
+            }
+
+
+            for (int i = index + value.Length; i < newArr.Length; i++)
+            {
+                newArr[i] = this[i - value.Length];
+            }
+
+            return new MyString(new string(newArr));
+        }
         #endregion
 
     }

@@ -118,6 +118,13 @@ namespace StringClass
 
 
         }
+        static void TestInsert()       //test 16
+        {
+            MyString s = new MyString("yousef amr mohamed");
+            Console.WriteLine(s.Insert(5, "&&&&"));
+
+
+        }
 
         static void Main(string[] args)
         {
@@ -136,7 +143,8 @@ namespace StringClass
             //TestStartWith();      //test 12
             //TestEndWith();       //test 13
             //  TestContains();       //test 14
-            TestGetWords();     //test 15
+            // TestGetWords();     //test 15
+            TestInsert();       //test 16
         }
     }
 }
