@@ -102,6 +102,16 @@ namespace StringClass
             Console.WriteLine(s.EndWith("ef"));
             Console.WriteLine(s.EndWith("g"));
         }
+
+        static void TestContains()       //test 14
+        {
+            MyString s = new MyString("yousef amr");
+            Console.WriteLine(s.Contains("yo"));
+            Console.WriteLine(s.Contains("g"));
+            Console.WriteLine(s.Contains("amr"));
+
+        }
+
         static void Main(string[] args)
         {
 
@@ -117,7 +127,8 @@ namespace StringClass
             //     TestComperasone();             //test 10
             // TestJoin();                         //test 11
             //TestStartWith();      //test 12
-            TestEndWith();       //test 13
+            //TestEndWith();       //test 13
+            TestContains();       //test 14
         }
     }
 }

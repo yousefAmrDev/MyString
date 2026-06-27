@@ -282,6 +282,17 @@ namespace StringClass
             }
             return true;
         }
+
+        public bool Contains(string value)
+        {
+            for (int i = 0; i <= Length - value.Length; i++)
+            {
+                if (this.SubString(i, value.Length).Equals(new MyString(value)))
+                    return true;
+            }
+
+            return false;
+        }
         #endregion
 
     }
