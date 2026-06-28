@@ -361,6 +361,25 @@ namespace StringClass
 
             return new MyString(new string(newArr));
         }
+
+        public MyString Remove(int index, int length)
+        {
+            if (index < 0 || length < 0 || index + length > Length)
+                throw new ArgumentException();
+
+            char[] newArr = new char[Length - length];
+
+            for (int i = 0; i < index; i++)
+            {
+                newArr[i] = this[i];
+            }
+            for (int i = index; i < newArr.Length; i++)
+            {
+                newArr[i] = this[i + length];
+            }
+            return new MyString(new string(newArr));
+        }
+
         #endregion
 
     }

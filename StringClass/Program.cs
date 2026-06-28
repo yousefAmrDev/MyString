@@ -126,6 +126,12 @@ namespace StringClass
 
         }
 
+        static void TestRemove()      //test 17
+        {
+            MyString s = new MyString("yousef amr");
+            Console.WriteLine(s.Remove(7, 2));
+
+        }
         static void Main(string[] args)
         {
 
@@ -144,7 +150,9 @@ namespace StringClass
             //TestEndWith();       //test 13
             //  TestContains();       //test 14
             // TestGetWords();     //test 15
-            TestInsert();       //test 16
+            //TestInsert();       //test 16
+            TestRemove();     //test 17
+
         }
     }
 }
