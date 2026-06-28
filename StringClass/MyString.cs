@@ -380,6 +380,59 @@ namespace StringClass
             return new MyString(new string(newArr));
         }
 
+        public MyString PadLeft(int totalWidth, char paddingChar)
+        {
+            if (totalWidth <= Length)
+                return this;
+
+            int paddingCount = totalWidth - Length;
+
+            char[] newArr = new char[totalWidth];
+
+            for (int i = 0; i < paddingCount; i++)
+            {
+                newArr[i] = paddingChar;
+            }
+
+            for (int i = paddingCount; i < totalWidth; i++)
+            {
+                newArr[i] = this[i - paddingCount];
+            }
+
+            return new MyString(new string(newArr));
+        }
+        public MyString PadRight(int totalWidth, char paddingChar)
+        {
+            if (totalWidth <= Length)
+                return this;
+
+            int paddingCount = totalWidth - Length;
+
+            char[] newArr = new char[totalWidth];
+
+            for (int i = 0; i < Length; i++)
+            {
+                newArr[i] = this[i];
+            }
+
+            for (int i = Length; i < totalWidth; i++)
+            {
+                newArr[i] = paddingChar;
+            }
+
+            return new MyString(new string(newArr));
+        }
+        public MyString PadLeft(int totalWidth)
+        {
+            return PadLeft(totalWidth, ' ');
+        }
+
+        public MyString PadRight(int totalWidth)
+        {
+            return PadRight(totalWidth, ' ');
+        }
+
+
         #endregion
 
     }

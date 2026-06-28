@@ -132,6 +132,16 @@ namespace StringClass
             Console.WriteLine(s.Remove(7, 2));
 
         }
+
+        static void TestPading()   //test 18
+        {
+            MyString S = new MyString("22");
+            Console.WriteLine(S.PadLeft(5, '0'));
+            Console.WriteLine(S.PadRight(5, '0'));
+            Console.WriteLine(S.PadRight(5));
+            Console.WriteLine(S.PadLeft(5));
+
+        }
         static void Main(string[] args)
         {
 
@@ -151,7 +161,9 @@ namespace StringClass
             //  TestContains();       //test 14
             // TestGetWords();     //test 15
             //TestInsert();       //test 16
-            TestRemove();     //test 17
+            // TestRemove();     //test 17
+            TestPading();  //test 18
+
 
         }
     }
