@@ -482,6 +482,46 @@ namespace StringClass
 
             return newString + ellipsis;
         }
+
+        public MyString Normalize()
+        {
+            List<char> temp = new List<char>();
+            if (Length == 0)
+                return this;
+
+            for (int i = 0; i < Length - 1; i++)
+            {
+                if (this[i] == ' ' && this[i + 1] == ' ')
+                    continue;
+
+                temp.Add(this[i]);
+            }
+            if (this[Length - 1] != ' ')
+                temp.Add(this[Length - 1]);
+
+            return new MyString(new string(temp.ToArray())).Trim();
+        }
+
+        public MyString ToTitleCase()
+        {
+            MyString titleString = this.Normalize();
+            char[] chars = titleString.ToString().ToCharArray();
+            if (titleString.Length > 0 && char.IsLetter(titleString[0]))
+            {
+                chars[0] = char.ToUpper(chars[0]);
+            }
+            for (int i = 0; i < titleString.Length; i++)
+            {
+                if (titleString[i] == ' ')
+                {
+                    if (char.IsLetter(titleString[i + 1]) && char.IsLower(titleString[i + 1]))
+                    {
+                        chars[i + 1] = char.ToUpper(chars[i + 1]);
+                    }
+                }
+            }
+            return new MyString(new string(chars));
+        }
         #endregion
 
     }

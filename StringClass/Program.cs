@@ -164,6 +164,20 @@ namespace StringClass
 
 
         }
+        static void TestNormalize()  //test 22
+        {
+
+            MyString s = new MyString("tfd      vvn          fsp0f");
+            Console.WriteLine(s.Normalize());
+
+
+        }
+
+        static void TestTitleCase()  //test 23
+        {
+            MyString s = new MyString("tfd      vvn          fsp0f");
+            Console.WriteLine(s.ToTitleCase());
+        }
 
         static void Main(string[] args)
         {
@@ -188,8 +202,9 @@ namespace StringClass
             //TestPading();  //test 18
             // TestReplaseSubString();   //test 19
             // TestSplitByLength();       //test 20
-            TestTrucate(); //test 21
-
+            //TestTrucate(); //test 21
+            // TestNormalize(); //test 22
+            TestTitleCase();  //test 23
         }
     }
 }
