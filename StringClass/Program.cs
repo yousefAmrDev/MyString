@@ -142,6 +142,14 @@ namespace StringClass
             Console.WriteLine(S.PadLeft(5));
 
         }
+
+        static void TestReplaseSubString()  //test 19
+        {
+            MyString s = new MyString("yousef amr");
+            MyString s2 = s.ReplaceSubString("amr", "yousef");
+            Console.WriteLine(s2);
+        }
+
         static void Main(string[] args)
         {
 
@@ -162,7 +170,8 @@ namespace StringClass
             // TestGetWords();     //test 15
             //TestInsert();       //test 16
             // TestRemove();     //test 17
-            TestPading();  //test 18
+            //TestPading();  //test 18
+            TestReplaseSubString();   //test 19
 
 
         }

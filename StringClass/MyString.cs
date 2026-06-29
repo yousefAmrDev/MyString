@@ -284,16 +284,23 @@ namespace StringClass
             }
             return true;
         }
-
-        public bool Contains(string value)
+        int SearchFor(string value)
         {
+            if (string.IsNullOrEmpty(value) || value.Length > Length)
+                return -1;
+
             for (int i = 0; i <= Length - value.Length; i++)
             {
                 if (this.SubString(i, value.Length).Equals(new MyString(value)))
-                    return true;
+                    return i;
             }
 
-            return false;
+            return -1;
+        }
+        public bool Contains(string value)
+        {
+            bool found = SearchFor(value) > -1 ? true : false;
+            return found;
         }
 
         public MyString[] GetWords()
@@ -430,6 +437,21 @@ namespace StringClass
         public MyString PadRight(int totalWidth)
         {
             return PadRight(totalWidth, ' ');
+        }
+
+        public MyString ReplaceSubString(string oldSubString, string newSubString)
+        {
+            if (string.IsNullOrEmpty(oldSubString))
+                return this;
+
+            int index = SearchFor(oldSubString);
+
+            if (index == -1)
+                return this;
+
+            MyString afterRemove = Remove(index, oldSubString.Length);
+
+            return afterRemove.Insert(index, newSubString);
         }
 
 
