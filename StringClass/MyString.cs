@@ -470,6 +470,18 @@ namespace StringClass
             return splitArr.ToString();
         }
 
+        public MyString Truncate(int length, string ellipsis)
+        {
+            if (length < 0)
+                throw new ArgumentException();
+
+            if (length >= Length)
+                return this;
+
+            MyString newString = this.SubString(0, length);
+
+            return newString + ellipsis;
+        }
         #endregion
 
     }

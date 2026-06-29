@@ -156,6 +156,15 @@ namespace StringClass
             s.SplitByLength(3);
         }
 
+        static void TestTrucate()  //test 21
+        {
+
+            MyString s = new MyString("tfdvvnfsp0f");
+            s.Truncate(3, "...");
+
+
+        }
+
         static void Main(string[] args)
         {
 
@@ -178,7 +187,8 @@ namespace StringClass
             // TestRemove();     //test 17
             //TestPading();  //test 18
             // TestReplaseSubString();   //test 19
-            TestSplitByLength();       //test 20
+            // TestSplitByLength();       //test 20
+            TestTrucate(); //test 21
 
         }
     }
