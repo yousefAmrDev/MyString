@@ -454,6 +454,21 @@ namespace StringClass
             return afterRemove.Insert(index, newSubString);
         }
 
+        public MyString SplitByLength(int length)
+        {
+
+            int newLength = (Length % length == 0) ? Length / length : (Length / length) + 1;
+            string[] splitArr = new string[newLength];
+            int index = 0;
+            for (int i = 0; i < Length; i++)
+            {
+                splitArr[index] += this[i];
+                if ((i + 1) % length == 0)
+                    index++;
+
+            }
+            return splitArr.ToString();
+        }
 
         #endregion
 

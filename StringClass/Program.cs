@@ -150,6 +150,12 @@ namespace StringClass
             Console.WriteLine(s2);
         }
 
+        static void TestSplitByLength()  //test 20
+        {
+            MyString s = new MyString("tfdvvnfsp0f");
+            s.SplitByLength(3);
+        }
+
         static void Main(string[] args)
         {
 
@@ -171,8 +177,8 @@ namespace StringClass
             //TestInsert();       //test 16
             // TestRemove();     //test 17
             //TestPading();  //test 18
-            TestReplaseSubString();   //test 19
-
+            // TestReplaseSubString();   //test 19
+            TestSplitByLength();       //test 20
 
         }
     }
