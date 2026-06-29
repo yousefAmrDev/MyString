@@ -286,14 +286,29 @@ namespace StringClass
         }
         int SearchFor(string value)
         {
+
             if (string.IsNullOrEmpty(value) || value.Length > Length)
                 return -1;
 
             for (int i = 0; i <= Length - value.Length; i++)
             {
-                if (this.SubString(i, value.Length).Equals(new MyString(value)))
+                bool match = true;
+
+                for (int j = 0; j < value.Length; j++)
+                {
+
+                    if (this[i + j] != value[j])
+                    {
+                        match = false;
+                        break;
+                    }
+                }
+
+
+                if (match)
                     return i;
             }
+
 
             return -1;
         }
