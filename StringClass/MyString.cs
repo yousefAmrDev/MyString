@@ -537,7 +537,7 @@ namespace StringClass
             }
             return new MyString(new string(chars));
         }
-        public MyString SubStringBefor(string delimiter)
+        public MyString SubStringBefore(string delimiter)
         {
             int index = SearchFor(delimiter);
             return (index < 0) ? new MyString("") : this.SubString(0, index);
@@ -548,6 +548,30 @@ namespace StringClass
             int index = SearchFor(delimiter);
             return (index < 0) ? new MyString("") : this.SubString(index + delimiter.Length, Length - index - delimiter.Length);
 
+        }
+        public MyString[] SplitLines()
+        {
+            List<MyString> lst = new List<MyString>();
+
+            StringBuilder word = new StringBuilder();
+
+            for (int i = 0; i < Length; i++)
+            {
+                if (this[i] != '\n')
+                {
+                    word.Append(this[i]);
+                }
+                else
+                {
+                    lst.Add(word.ToString());
+                    word.Clear();
+                }
+            }
+
+            if (word.Length > 0)
+                lst.Add(word.ToString());
+
+            return lst.ToArray();
         }
         #endregion
 

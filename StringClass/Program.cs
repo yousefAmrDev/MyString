@@ -181,8 +181,16 @@ namespace StringClass
         static void TestSubStringBeforAndAfter()  //test 24
         {
             MyString s = new MyString("c## is Cool");
-            Console.WriteLine(s.SubStringBefor("#"));
+            Console.WriteLine(s.SubStringBefore("#"));
             Console.WriteLine(s.SubStringAfter("##"));
+        }
+        static void TestSplitLies()  //test 25
+        {
+            MyString s = new MyString("yousef \n amr\n dev");
+            var lines = s.SplitLines();
+            foreach (var line in lines)
+                Console.WriteLine(line);
+
         }
 
         static void Main(string[] args)
@@ -211,7 +219,8 @@ namespace StringClass
             //TestTrucate(); //test 21
             // TestNormalize(); //test 22
             // TestTitleCase();  //test 23
-            TestSubStringBeforAndAfter();//test 24
+            // TestSubStringBeforAndAfter();//test 24
+            TestSplitLies();  //test 25
         }
     }
 }
