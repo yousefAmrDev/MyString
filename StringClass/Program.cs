@@ -178,6 +178,12 @@ namespace StringClass
             MyString s = new MyString("tfd      vvn          fsp0f");
             Console.WriteLine(s.ToTitleCase());
         }
+        static void TestSubStringBeforAndAfter()  //test 24
+        {
+            MyString s = new MyString("c## is Cool");
+            Console.WriteLine(s.SubStringBefor("#"));
+            Console.WriteLine(s.SubStringAfter("##"));
+        }
 
         static void Main(string[] args)
         {
@@ -204,7 +210,8 @@ namespace StringClass
             // TestSplitByLength();       //test 20
             //TestTrucate(); //test 21
             // TestNormalize(); //test 22
-            TestTitleCase();  //test 23
+            // TestTitleCase();  //test 23
+            TestSubStringBeforAndAfter();//test 24
         }
     }
 }

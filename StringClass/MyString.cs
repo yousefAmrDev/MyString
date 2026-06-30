@@ -537,6 +537,18 @@ namespace StringClass
             }
             return new MyString(new string(chars));
         }
+        public MyString SubStringBefor(string delimiter)
+        {
+            int index = SearchFor(delimiter);
+            return (index < 0) ? new MyString("") : this.SubString(0, index);
+
+        }
+        public MyString SubStringAfter(string delimiter)
+        {
+            int index = SearchFor(delimiter);
+            return (index < 0) ? new MyString("") : this.SubString(index + delimiter.Length, Length - index - delimiter.Length);
+
+        }
         #endregion
 
     }
