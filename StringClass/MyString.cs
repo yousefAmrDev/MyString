@@ -573,6 +573,17 @@ namespace StringClass
 
             return lst.ToArray();
         }
+
+        public int CountOccurrence(char c)
+        {
+            int count = 0;
+            for (int i = 0; i < Length; i++)
+            {
+                if (this[i] == c)
+                    count++;
+            }
+            return count;
+        }
         #endregion
 
     }

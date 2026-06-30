@@ -192,6 +192,12 @@ namespace StringClass
                 Console.WriteLine(line);
 
         }
+        static void TestCountOccurence()  //test 26
+        {
+            MyString s = new MyString("banana");
+            Console.WriteLine(s.CountOccurrence('n'));
+
+        }
 
         static void Main(string[] args)
         {
@@ -220,7 +226,8 @@ namespace StringClass
             // TestNormalize(); //test 22
             // TestTitleCase();  //test 23
             // TestSubStringBeforAndAfter();//test 24
-            TestSplitLies();  //test 25
+            //  TestSplitLies();  //test 25
+            TestCountOccurence(); //test 26
         }
     }
 }
